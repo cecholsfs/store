@@ -1,24 +1,42 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Hello World Rails Application
 
-Things you may want to cover:
+A simple Ruby on Rails application created to learn the fundamentals of rails devlopment.
 
-* Ruby version
+Features
 
-* System dependencies
+- Display a Hello World page
+- Uses Rails routing
+- Includes a HelloController
+- Demonstrates baasic MVC architechture
 
-* Configuration
 
-* Database creation
+Technologies Used
+- Ruby
+- Ruby On Rails
+- SQLite
+- Git
+- Github
 
-* Database initialization
+  Getting STarted
+  Clone the repository
+  Git clone <repository-url>
+Navigate to the project directory:
+cd Store
+bins/rails server
 
-* How to run the test suite
+In  browser visit
+http://127.0.0.1.3000
 
-* Services (job queues, cache servers, search engines, etc.)
+Learning Objectives
+This project was crteated to gain experience with:
+- Rails routing
+- Controllers and actions
+- Views
+- Debugging with Rails
+- Git and GitHub workflows
 
-* Deployment instructions
-
-* ...
+  Author
+  Cencere Echols
+  Infomation Systems Major|Software Engineer Intern @ Fearless
