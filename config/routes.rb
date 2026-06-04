@@ -1,5 +1,7 @@
 Rails.application.routes.draw do
   get "hello/world"
+  get "hello/index"
+  get "helloworld/index"
   root "hello#world"
 
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
