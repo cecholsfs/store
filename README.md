@@ -37,6 +37,10 @@ This project was crteated to gain experience with:
 - Debugging with Rails
 - Git and GitHub workflows
 
+Bonus ***
+- Add a "Hello Fearless" page
+  - I used a Clickable link
+
   Author
   Cencere Echols
   Infomation Systems Major|Software Engineer Intern @ Fearless
